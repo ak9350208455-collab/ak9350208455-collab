@@ -14,11 +14,11 @@
 - **Frameworks:** FastAPI, React.js, TypeScript, Electron  
 
 ## 🚀 Pinned Projects
-- [Blinkit Sales Analysis Dashboard](#) — Power BI dashboard with KPIs (Total Sales: 1.20M, Avg Rating: 3.92)
+- [Blinkit Sales Analysis Dashboard](https://github.com/ak9350208455-collab/blinkit-sales-dashboard) — Power BI dashboard with KPIs (Total Sales: 1.20M, Avg Rating: 3.92)
 - https://github.com/ak9350208455-collab/blinkit-sales-dashboard
-- [Apple Inc. Stock Market Analysis](#) — 100-day stock analysis using Alpha Vantage API & Power BI
+- [Apple Inc. Stock Market Analysis](https://github.com/ak9350208455-collab/-apple-stock-dashboard-README.md) — 100-day stock analysis using Alpha Vantage API & Power BI
 - https://github.com/ak9350208455-collab/-apple-stock-dashboard-README.md
-- [U.G.A.N.A. — AI Desktop Assistant](#) — FastAPI + React + Electron + Gemini API desktop assistant
+- [U.G.A.N.A. — AI Desktop Assistant](https://github.com/ak9350208455-collab/-U.G.A.N.A) — FastAPI + React + Electron + Gemini API desktop assistant
 - https://github.com/ak9350208455-collab/-U.G.A.N.A
 
 ## 📊 What I Do

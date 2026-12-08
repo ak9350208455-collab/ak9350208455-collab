@@ -15,6 +15,7 @@
 
 ## 🚀 Pinned Projects
 - [Blinkit Sales Analysis Dashboard](#) — Power BI dashboard with KPIs (Total Sales: 1.20M, Avg Rating: 3.92)
+- https://github.com/ak9350208455-collab/blinkit-sales-dashboard
 - [Apple Inc. Stock Market Analysis](#) — 100-day stock analysis using Alpha Vantage API & Power BI
 - [U.G.A.N.A. — AI Desktop Assistant](#) — FastAPI + React + Electron + Gemini API desktop assistant
 

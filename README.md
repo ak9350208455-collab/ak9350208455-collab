@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ankit Kumar 👋
 
-<!--
-**ak9350208455-collab/ak9350208455-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech in Artificial Intelligence & Data Science** | LNCT, Bhopal  
+📍 Bhopal, Madhya Pradesh  
+📧 ak9350208455@gmail.com  
+🔗 [LinkedIn](#) | [Portfolio](#) | [LeetCode](#) | [GeeksforGeeks](#)
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Languages:** Python, SQL  
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
+- **BI & Visualization:** Power BI, Power Query, DAX, Excel  
+- **Developer Tools:** Jupyter Notebook, Google Colab, VS Code, Git, GitHub, MySQL  
+- **Cloud:** Microsoft Azure (Azure ML, Azure Data Factory, Azure Storage)  
+- **Frameworks:** FastAPI, React.js, TypeScript, Electron  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Pinned Projects
+- [Blinkit Sales Analysis Dashboard](#) — Power BI dashboard with KPIs (Total Sales: 1.20M, Avg Rating: 3.92)
+- [Apple Inc. Stock Market Analysis](#) — 100-day stock analysis using Alpha Vantage API & Power BI
+- [U.G.A.N.A. — AI Desktop Assistant](#) — FastAPI + React + Electron + Gemini API desktop assistant
+
+## 📊 What I Do
+Data cleaning, KPI development, interactive dashboards, SQL analysis, and AI-based applications.
+
+📫 Seeking entry-level **Data Analyst / Business Intelligence Analyst** roles

@@ -3,7 +3,7 @@
 **B.Tech in Artificial Intelligence & Data Science** | LNCT, Bhopal  
 📍 Bhopal, Madhya Pradesh  
 📧 ak9350208455@gmail.com  
-🔗 [LinkedIn](#) | [Portfolio](#) | [LeetCode](#) | [GeeksforGeeks](#)
+🔗 [LinkedIn](www.linkedin.com/in/ankit-kumar-73226a31a) | [Portfolio](#) |] | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/ak935020szg)
 
 ## 🛠️ Tech Stack
 - **Languages:** Python, SQL  
